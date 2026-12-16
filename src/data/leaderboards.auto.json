@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-12-14",
+  "refreshedAt": "2026-12-16",
   "sources": {
     "ltcb": "http://mattmahoney.net/dc/text.html",
     "silesia": "http://mattmahoney.net/dc/silesia.html",
@@ -76,6 +76,22 @@
     ],
     "silesia": [
       {
+        "method": "<a href=https://github.com/catcherintheroad-hub/silesia-hybrid/tree/v3.0.0>silesia-hybrid v3</a>",
+        "year": 2026,
+        "metric": "25.58 MB",
+        "metricShort": "25578391",
+        "lowerIsBetter": true,
+        "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
+      },
+      {
+        "method": "<a href=https://github.com/hxim/paq8px>paq8px_v218</a> -12L",
+        "year": 2026,
+        "metric": "27.54 MB",
+        "metricShort": "27541219",
+        "lowerIsBetter": true,
+        "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
+      },
+      {
         "method": "paq8px_v217 -12L",
         "year": 2026,
         "metric": "27.68 MB",
@@ -104,22 +120,6 @@
         "year": 2026,
         "metric": "28.03 MB",
         "metricShort": "28025541",
-        "lowerIsBetter": true,
-        "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
-      },
-      {
-        "method": "paq8px_v206 -12TL",
-        "year": 2026,
-        "metric": "28.24 MB",
-        "metricShort": "28241197",
-        "lowerIsBetter": true,
-        "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
-      },
-      {
-        "method": "precomp v0.4.7 -cn | cmix v21",
-        "year": 2026,
-        "metric": "28.26 MB",
-        "metricShort": "28261094",
         "lowerIsBetter": true,
         "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
       }
