@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-12-25",
+  "refreshedAt": "2026-12-26",
   "sources": {
     "ltcb": "http://mattmahoney.net/dc/text.html",
     "silesia": "http://mattmahoney.net/dc/silesia.html",
@@ -8,8 +8,122 @@
     "clic0075": "https://clic2025.compression.cc/leaderboard/image_0_075/test/"
   },
   "boards": {
-    "enwik9_mahoney": [],
-    "silesia": [],
+    "enwik9_mahoney": [
+      {
+        "method": "nncp v2",
+        "year": 2024,
+        "metric": "114.32 MB (enwik9+decompressor)",
+        "metricShort": "114317255",
+        "lowerIsBetter": true,
+        "sourceUrl": "http://mattmahoney.net/dc/text.html"
+      },
+      {
+        "method": "nncp v2.1",
+        "year": 2024,
+        "metric": "112.22 MB (enwik9+decompressor)",
+        "metricShort": "112219309",
+        "lowerIsBetter": true,
+        "sourceUrl": "http://mattmahoney.net/dc/text.html"
+      },
+      {
+        "method": "nncp v3",
+        "year": 2024,
+        "metric": "110.03 MB (enwik9+decompressor)",
+        "metricShort": "110034293",
+        "lowerIsBetter": true,
+        "sourceUrl": "http://mattmahoney.net/dc/text.html"
+      },
+      {
+        "method": "nncp v3.1",
+        "year": 2024,
+        "metric": "108.38 MB (enwik9+decompressor)",
+        "metricShort": "108378032",
+        "lowerIsBetter": true,
+        "sourceUrl": "http://mattmahoney.net/dc/text.html"
+      },
+      {
+        "method": "nncp v3.2",
+        "year": 2024,
+        "metric": "106.63 MB (enwik9+decompressor)",
+        "metricShort": "106632363",
+        "lowerIsBetter": true,
+        "sourceUrl": "http://mattmahoney.net/dc/text.html"
+      },
+      {
+        "method": "cmix v1",
+        "year": 2024,
+        "metric": "128.65 MB (enwik9+decompressor)",
+        "metricShort": "128647538",
+        "lowerIsBetter": true,
+        "sourceUrl": "http://mattmahoney.net/dc/text.html"
+      },
+      {
+        "method": "cmix v2",
+        "year": 2024,
+        "metric": "126.32 MB (enwik9+decompressor)",
+        "metricShort": "126323656",
+        "lowerIsBetter": true,
+        "sourceUrl": "http://mattmahoney.net/dc/text.html"
+      },
+      {
+        "method": "cmix v3",
+        "year": 2024,
+        "metric": "125.97 MB (enwik9+decompressor)",
+        "metricShort": "125971560",
+        "lowerIsBetter": true,
+        "sourceUrl": "http://mattmahoney.net/dc/text.html"
+      }
+    ],
+    "silesia": [
+      {
+        "method": "<a href=https://github.com/kznsq/flz>flz</a> 2.0 -smax",
+        "year": 2026,
+        "metric": "25.54 MB",
+        "metricShort": "25539293",
+        "lowerIsBetter": true,
+        "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
+      },
+      {
+        "method": "<a href=https://github.com/catcherintheroad-hub/silesia-hybrid/tree/v3.0.0>silesia-hybrid v3</a>",
+        "year": 2026,
+        "metric": "25.58 MB",
+        "metricShort": "25578391",
+        "lowerIsBetter": true,
+        "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
+      },
+      {
+        "method": "flz 2.0 -x -m4",
+        "year": 2026,
+        "metric": "26.67 MB",
+        "metricShort": "26672672",
+        "lowerIsBetter": true,
+        "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
+      },
+      {
+        "method": "<a href=https://github.com/hxim/paq8px>paq8px_v218</a> -12L",
+        "year": 2026,
+        "metric": "27.54 MB",
+        "metricShort": "27541219",
+        "lowerIsBetter": true,
+        "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
+      },
+      {
+        "method": "paq8px_v217 -12L",
+        "year": 2026,
+        "metric": "27.68 MB",
+        "metricShort": "27682006",
+        "lowerIsBetter": true,
+        "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
+      },
+      {
+        "method": "paq8px_v215 -12L",
+        "year": 2026,
+        "metric": "27.83 MB",
+        "metricShort": "27825511",
+        "lowerIsBetter": true,
+        "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
+      }
+    ],
     "hutter": [
       {
         "method": "? (Hutter, You?)",
